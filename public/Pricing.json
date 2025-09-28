@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "title": "Basic",
+    "price": "$9/month",
+    "features": [
+      "Access to core features",
+      "1 project",
+      "Email support",
+      "Community access"
+    ],
+    "buttonText": "Get Started"
+  },
+  {
+    "id": 2,
+    "title": "Premium",
+    "popular": "true",
+    "price": "$29/month",
+    "features": [
+      "Everything in Basic",
+      "Unlimited projects",
+      "Priority support",
+      "Advanced analytics"
+    ],
+    "buttonText": "Upgrade Now"
+  },
+  {
+    "id": 3,
+    "title": "Family",
+    "price": "$49/month",
+    "features": [
+      "Everything in Premium",
+      "Up to 5 users included",
+      "Shared workspace",
+      "24/7 support"
+    ],
+    "buttonText": "Choose Family Plan"
+  }
+]
